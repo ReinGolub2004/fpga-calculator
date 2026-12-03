@@ -77,6 +77,7 @@ set_property PACKAGE_PIN U17 [get_ports btnD]
 set_property PACKAGE_PIN W19 [get_ports btnL]
 	set_property IOSTANDARD LVCMOS33 [get_ports btnL]
 
+
 ## LEDs
 set_property PACKAGE_PIN U16 [get_ports {led[0]}]
 	set_property IOSTANDARD LVCMOS33 [get_ports {led[0]}]
